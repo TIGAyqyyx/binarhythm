@@ -1,0 +1,20 @@
+<div class="relative min-h-screen flex flex-col bg-slate-50 font-sans selection:bg-cyan-200 selection:text-cyan-900">
+  <app-navbar />
+  <main class="flex-grow">
+    <app-hero />
+    <app-about />
+    <app-features />
+    <app-portfolio />
+    <app-pricing />
+    <app-team />
+    <app-contact />
+  </main>
+  <app-footer />
+
+  <!-- Mobile Floating Contact Button (Mobile Optimization) -->
+  <a href="#contact" class="fixed bottom-6 right-6 lg:hidden z-40 w-14 h-14 bg-cyan-600 text-white rounded-full shadow-2xl flex items-center justify-center animate-bounce-slow hover:bg-cyan-700 active:scale-95 transition-all">
+    <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+    </svg>
+  </a>
+</div>
